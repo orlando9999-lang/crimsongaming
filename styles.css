@@ -1,0 +1,195 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: white;
+    color: #333;
+}
+
+/* HEADER Y NAVEGACIÓN */
+.header {
+    padding: 20px 40px;
+    border-bottom: 1px solid wheat;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Logo Estilo */
+
+.logo-img {
+    width: 300px;
+    height: auto;
+
+}
+.brand-crimson {
+    font-weight: 700;
+    font-size: 22px;
+    color: #000;
+}
+.brand-gaming {
+    font-weight: 700;
+    font-size: 22px;
+    color: #000;
+}
+
+/* Buscador */
+.search-container {
+    position: relative;
+    flex: 1;
+    max-width: 500px;
+    min-width: 200px;
+}
+.search-input {
+    width: 100%;
+    padding: 8px 15px 8px 40px;
+    border: 1px solid black;
+    border-radius: 20px;
+    outline: none;
+    font-size: 16px;
+}
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+    font-size: 14px;
+}
+
+/* Acciones Usuario / Cesta */
+.user-actions {
+    display: flex;
+    gap: 25px;
+}
+.action-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+}
+.action-item i {
+    font-size: 24px;
+}
+
+/* Menú de categorías */
+.nav-menu {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: black;
+}
+.nav-menu span {
+    color: whitesmoke;
+}
+.nav-menu a.disabled {
+    color: rgb(155, 152, 152);
+    cursor: not-allowed;
+}
+
+/* CONTENEDOR PRINCIPAL Y GRID DE PRODUCTOS */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    column-gap: 40px;
+    row-gap: 50px;
+}
+
+/* TARJETA DE PRODUCTO */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.product-img-wrapper {
+    background-color: rgb(255, 255, 255); /* Fondo gris claro similar a la imagen */
+    border-radius: 8px;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.product-img-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.product-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+    line-height: 1.3;
+    margin-bottom: 8px;
+    min-height: 36px; /* Mantiene la alineación si el texto tiene 2 líneas */
+    text-transform: uppercase;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 15px;
+}
+
+/* BOTÓN AL CARRITO */
+.btn-cart {
+    background-color: transparent;
+    border: 1px solid black;
+    padding: 6px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-cart:hover {
+    background-color: black;
+    color: white;
+}
+
+/* RESPONSIVO MÓVIL */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+    }
+    .nav-menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .nav-menu span {
+        display: none; /* Oculta los separadores en móvil para mejor flujo */
+    }
+}
